@@ -1,4 +1,4 @@
-# Gaussian Splats Web Viewer
+# Gaussian Splats Web Viewer 🌐
 
 [![Stars](https://img.shields.io/github/stars/candemiroguzhan/gaussian-splats-web-viewer?style=social)](https://github.com/candemiroguzhan/gaussian-splats-web-viewer) [![Forks](https://img.shields.io/github/forks/candemiroguzhan/gaussian-splats-web-viewer?style=social)](https://github.com/candemiroguzhan/gaussian-splats-web-viewer) [![Issues](https://img.shields.io/github/issues/candemiroguzhan/gaussian-splats-web-viewer)](https://github.com/candemiroguzhan/gaussian-splats-web-viewer/issues) [![Contributors](https://img.shields.io/github/contributors/candemiroguzhan/gaussian-splats-web-viewer)](https://github.com/candemiroguzhan/gaussian-splats-web-viewer/graphs/contributors) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE) ![WebGL2](https://img.shields.io/badge/WebGL2-supported-blue)
 
