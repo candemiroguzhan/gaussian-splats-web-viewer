@@ -1,10 +1,10 @@
 # Gaussian Splats Web Viewer
 
-[![Stars](https://img.shields.io/github/stars/candemiroguzhan/gaussian-splats-viewer?style=social)](https://github.com/candemiroguzhan/gaussian-splats-viewer) [![Forks](https://img.shields.io/github/forks/candemiroguzhan/gaussian-splats-viewer?style=social)](https://github.com/candemiroguzhan/gaussian-splats-viewer) [![Issues](https://img.shields.io/github/issues/candemiroguzhan/gaussian-splats-viewer)](https://github.com/candemiroguzhan/gaussian-splats-viewer/issues) [![Contributors](https://img.shields.io/github/contributors/candemiroguzhan/gaussian-splats-viewer)](https://github.com/candemiroguzhan/gaussian-splats-viewer/graphs/contributors) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE) ![WebGL2](https://img.shields.io/badge/WebGL2-supported-blue)
+[![Stars](https://img.shields.io/github/stars/candemiroguzhan/gaussian-splats-web-viewer?style=social)](https://github.com/candemiroguzhan/gaussian-splats-web-viewer) [![Forks](https://img.shields.io/github/forks/candemiroguzhan/gaussian-splats-web-viewer?style=social)](https://github.com/candemiroguzhan/gaussian-splats-web-viewer) [![Issues](https://img.shields.io/github/issues/candemiroguzhan/gaussian-splats-web-viewer)](https://github.com/candemiroguzhan/gaussian-splats-web-viewer/issues) [![Contributors](https://img.shields.io/github/contributors/candemiroguzhan/gaussian-splats-web-viewer)](https://github.com/candemiroguzhan/gaussian-splats-web-viewer/graphs/contributors) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE) ![WebGL2](https://img.shields.io/badge/WebGL2-supported-blue)
 
 A lightweight browser-based viewer for visualizing 3D Gaussian splat data produced by Apple Sharp (ml-sharp). Built with Vite and Three.js, this project demonstrates how ML-generated Gaussian splats can be served locally and rendered interactively in a modern web environment.
 
-> Note: Badge URLs assume the GitHub repository is `https://github.com/candemiroguzhan/gaussian-splats-viewer`. If your repo is located under a different owner or name, tell me and I'll update the badges.
+> Note: Badge URLs assume the GitHub repository is `https://github.com/candemiroguzhan/gaussian-splats-web-viewer`. If your repo is located under a different owner or name, tell me and I'll update the badges.
 
 ## ✨ Features
 
